@@ -17,7 +17,7 @@ resource "aws_route53_record" "ns-blog-certificate-record" {
   records         = [each.value.record]
   ttl             = 60
   type            = each.value.type
-  zone_id         = data.aws_route53_zone.hosted-zone.zone_id
+  zone_id         = data.aws_route53_zone.blog_hosted_zone.zone_id
 }
 
 resource "aws_acm_certificate_validation" "ns-blog-certificate-validation" {
