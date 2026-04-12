@@ -1,0 +1,6 @@
+#!/bin/bash
+
+echo "Syncing site to S3..."
+aws s3 sync _site s3://ns-blog-bucket --delete
+
+
