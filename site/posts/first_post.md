@@ -2,7 +2,7 @@
 layout: post
 title:  I made a Lexer in Rust
 date:   2025-03-19
-topic: Computers
+categories: Computers
 archive: true
 ---
 Over the past few months, I’ve been working on building a scripting language in 
