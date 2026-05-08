@@ -24,7 +24,7 @@ IMAGE|clock_sketch.webp|alarm clock
 So one of the most important things an alarm clock needs to do is keep the
 time reasonably well. I had an Arduino and had completed a few basic projects 
 aimed at little kids. In one of the projects you build a little digital "hour glass". 
-One of the things the project teaches is that the Arduino doesn't actually keep 
+The project teaches you that the Arduino doesn't actually keep 
 time very well and would drift at least several minutes over the course of the 
 day if not more. To keep the time accurately the Arduino's ATMEGA328PU chip 
 would need the help of an external chip that was designed for keeping the time. 
@@ -40,49 +40,52 @@ My very first attempt at soldering the DS3231 into the proto board went
 alright. It took some messing around with trying different iron tips and moving the
 temperature dial on the iron around, but eventually the solder started to stick. 
 Before this I had watched a bunch of youtube videos on soldering which pretty 
-much made me a soldering expert before I started. Once the DS3231 was in the 
-breadboard, some boilerplate I^2C protocol logic was needed to begin interfacing
-with the chip and start accurately reading and setting the time in software. 
-Soldering in and interfacing was the hardest part of the prototype, it was quick
-and easy to wire in buttons, a buzzer, and a little lcd display.
+much made me an expert before I even started. Once the DS3231 was in the 
+breadboard all that was needed was some boilerplate I^2C protocol logic before 
+I could begin interfacing with the chip to accurately read and set the time in software. 
+Soldering in the chip was the hardest part of the prototype, the rest of
+prototype just involved hand wiring in buttons, a buzzer, and a little LCD display.
 
 IMAGE|clock_prototype_1.webp|alarm clock
 
-It immediately became obvious that the small LCD display I had was way too small. 
-The alarm clock was going to need a much bigger display to be easily readable, especially if I wanted to read the time from across the room. Nothing online was within my price range and 
-also in the ideal size range was looking for the clock. So instead of using an 
-LCD or prebuilt display I decided I would build a custom display using 5mm LEDs
+It immediately became obvious that the small LCD display was way too small. 
+The alarm clock was going to need a much bigger display to be easily readable,
+especially to be able to read the time from across the room. Nothing online was
+both within my price range and in the ideal size range. So instead of using an 
+LCD or prebuilt display I decided to build a custom display using 5mm LEDs
 since I already had a bunch of those.
 
 A simple seven segment display with just four digits would require a lot of LEDS. 
-Even with just one LED per segment, that would require 28 LEDS. This posed 
-several challenges. Firstly, the arduino's ATMEGA328PU chip did not have that 28 pins,
+Even just one LED per segment would require 28 LEDS. This posed 
+several challenges. Firstly, the arduino's ATMEGA328PU chip did not have 28 pins,
 meaning there would need to be some more circuitry to control all those LEDs.
 Secondly, powering that many LEDs would require a decent bit of voltage that the chip 
 might not be able to supply. It took quite a while to figure out how to solve 
 these problems, but I landed on using a bit shift register along with some transistors 
 for multiplexing. The multiplexing greatly reduces the power required since only 
 one digit is turned on at a time, and the bit shift register handles the problem 
-not having enough pins. How it would work is a series of 4 transistors would
-select which digit to display, and than a byte would be shifted into the bit
-shift register to control which of the seven segments to enable. This would
-diplay just a single digit. To display all four digits, the program would loop
-through all four digits extremely fast, fast enough to make the display look
-to the human eye like all four digits are on simultaneously.
+not having enough pins. It would work via a series of 4 transistors that would
+first select which digit to display. Then a byte would be shifted into the bit
+shift register to control which of the seven segments to enable for that digit. 
+Together this would diplay just a single digit. To display all four digits, the 
+program would loop through all four digits performing this process extremely 
+fast, fast enough to make the display look to the human eye like all four digits 
+are on simultaneously.
 
 IMAGE|clock_prototype_2.webp|alarm clock
 
-Once the display circuitry was figured out, there was still the question of if
+Once the circuitry was figured out, there was still the question of if
 the display would actually look any good. I had some transluscent polymer clay
 and thought it could be cool to embed the LEDS into the clay so that they could
 shine through. At first it seemed possible to do this by just sticking
 the LEDs into some cardboard and soldering each LED to wires that could be stuck into
 a solder board. This was a terrible idea, the cardboard was flimsy, and
-soldering 28x2 LED connection directly would suck. Begrudgingly, I came to accept
-I would need to learn an EDA software and build my own frickin PCB. I was excited
-but also very duanted by this as I had no idea how hard this would turn out to be.
-After downloading easyEDA and I must say that it was actually pretty easy to 
-pick up. In a couple days I had my first simple little PCB laid out. Getting it 
+soldering 28x2 LED connections directly to individual wires would suck. 
+Begrudgingly, I came to accept the idea of learning an EDA software to build my 
+own frickin custom PCB. I was excited but also very duanted by this as I had no 
+idea how hard this would turn out to be.
+After downloading easyEDA it luckly wasn't too long before I started getting the
+hang of it. In a couple days I had my first simple little PCB laid out. Getting it 
 printed and shipped took a couple weeks as it had to come all the way from China.
 
 Once it showed up, I did my first major soldering session and inserted all 28
@@ -156,8 +159,8 @@ IMAGE|clock_soldered_pcb.webp|alarm clock
 All in all the alarm clock works pretty great. Its small, keeps the time well,
 is loud enough to wake me up on time, and looks pretty. 
 
-There is a few things I would change if I were to do a V2. The display doesn't
-do too good in the direct light (its hard to read) and might do good with more LEDs and possibly a 
+There is a few things I would change if I were to do a V2. The display is hard 
+to make out in the direct light (its hard to read) and might do good with more LEDs or possibly a 
 different type of LED. Also the buzzer works, but doesn't sound so great. A full 
 on speaker would be pretty cool, but that would require quite a few more new parts. 
 Overall though I'm happy with what I made, I had fun, and I learned alot. And 
