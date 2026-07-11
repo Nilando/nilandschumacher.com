@@ -144,12 +144,17 @@ fn load_post(path) {
 
       // find all post refs and replace with anchor tags
 
-
       // wrap everything in p tags
       self.body = body
         .split('\n\n')
         .filter(fn(item) { item != null && item.trim() != ''; })
-        .map(fn(item) { "<p>{item}</p>"; })
+        .map(fn(item) { 
+            if item.trim()[0] == '<' {
+              item;
+            } else {
+              "<p>{item}</p>"; 
+            }
+          })
         .join("\n");
     }
   };
@@ -301,20 +306,20 @@ site_map = {
   reset_site_folder: fn(self) {
     print("Reseting public directory ...");
 
-    directories_to_clear = ["./_site/pages", "./_site/images", "./_site/posts", "./_site/css", "./_site/js"];
+    directories_to_clear = ["_site/pages", "_site/images", "_site/posts", "_site/css", "_site/js"];
 
     if fs["read_dir"](".").find(fn(path) { path == "./_site"; }) == null {
       fs["create_dir"]("./_site");
     }
 
     paths = fs["read_dir"]("./_site");
-
     for dir in directories_to_clear {
-      if paths.find(fn(path) { path == dir; }) {
-        for path in read_dir_or_empty(dir) {
+      if paths.find(fn(path) { path == "./{dir}"; }) != null {
+        for path in fs["read_dir"](dir) {
           fs["remove_file"](path);
         }
       } else {
+
         fs["create_dir"](dir);
       }
     }
