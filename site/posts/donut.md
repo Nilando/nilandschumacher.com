@@ -8,4 +8,4 @@ categories: Random
 This is a donut I made in blender. And now its on the InTeRnEt!!!!!!!!
 YEAHHHHH!!!!!! DONUT!!!!!!!!!!!!!
 
-IMAGE|donut.webp|epic donut
+![epic donut](donut.webp)

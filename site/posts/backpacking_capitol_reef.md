@@ -5,7 +5,7 @@ date:   2026-04-05
 categories: Travel Camping
 ---
 
-IMAGE|cassidy_arch.webp|Cassidy Arch
+![Cassidy Arch](cassidy_arch.webp)
 
 Last week Margo and I drove all the way to the remote, Capitol Reef National Park, in Utah. Our plan was to complete a two night backpacking loop through canyons, creeks, and overlooks right in the center of the park. We then would continue East to Moab, UT to catch some rest in a hotel before visiting Arches and Canyonlands National Parks.
 
@@ -15,7 +15,7 @@ I had been to Capitol Reef as a little kid over 10 years ago, and had very fond 
 
 To get to the park was quite a journey, and mostly consisted of driving on the I-50 "The Loneliest Road in America" to take us all the way through Nevada. Despite being the loneliest road, we still had a pretty eventful drive. We saw wild horses, prong horn, our car hit a tumble weed, I ate the most disgusting grilled cheese sandwhich ever(it was from Sonic and I will never be going there again), and we even made a quick pit stop to see some petroglyphs out in the middle of nowhere. As we were driving through what felt like the middle of nowhere Nevada we saw a sign that said "Hickison Petroglyph Recreation Area" and we pulled out into a dirt road leading up to a small wooded and rocky area. We completed a quick 0.3 mile loop to see the petroglyphs on some of the small rock outcroppings which admittedly we weren't very impressed by. The petroglyphs were mostly abstract straight lines, along with some horseshoe shaped designs, and someone who graffitied "ERIN" across the rock face. However, after looking up the petroglyphs now I'm astonished to learn that the ones at the site we visited are estimated to be prehistoric, made possibly around 10,000 BC! (We would later see lots of petroglyphs in Utah but all dating to around 1000 years old). We only had a few short stops though, and to start out the hike on time we had no other option than to split the drive into two days. So we stayed the night at Ely, Nevada which was something like three or four hours from Captiol Reef.
 
-IMAGE|fremont_river.webp|Me in the Fremont River
+![Me in the Fremont River](fremont_river.webp)
 
 Me in the Fremont River. The river is named after John C Fremont.
 
@@ -27,7 +27,7 @@ Near the end of the hike there was a small section where a faint trail led us up
 
 For dinner we had mashed potatoes with top ramen(very salty & yummy!). Later during the night the stars came out in stunning fashion and we also got to listen to a lone coyote yipping as it made its way past our camp down further into the canyon.
 
-IMAGE|spring_canyon.webp|Spring Canyon
+![Spring Canyon](spring_canyon.webp)
 
 Spring Canyon
 
@@ -39,7 +39,7 @@ When we got to the visitors center we were beat! But we had one more section to 
 
 We ended up finding a sandy wash out of the site from the trail by just a quarter mile or so, and we slept very good on the soft sand. 
 
-IMAGE|sulphur_creek_waterfall.webp|Waterfall in Sulphur Creek
+![Waterfall in Sulphur Creek](sulphur_creek_waterfall.webp)
 
 View of the first small waterfall in Sulphur Creek.
 
@@ -52,21 +52,21 @@ After the detour we hiked another couple miles down the Grand Wash which was muc
 ## Links
 
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/John_C._Fr%C3%A9mont">John C Fremont</a></li>
-<li><a href="https://www.blm.gov/visit/hickison-petroglyph-recreation-area">Hickison
-Petroglyph Recreation Area</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Fremont_culture">Wiki page about Fremont
-Culture</a>: I didn't end up mentioning this, but on the way out we stopped by
-some more petroglyphs, but these ones were only around 1000 years old and done
-by the Fremont peoples.</li>
+    <li><a href="https://en.wikipedia.org/wiki/John_C._Fr%C3%A9mont">John C Fremont</a></li>
+    <li><a href="https://www.blm.gov/visit/hickison-petroglyph-recreation-area">Hickison
+    Petroglyph Recreation Area</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Fremont_culture">Wiki page about Fremont
+    Culture</a>: I didn't end up mentioning this, but on the way out we stopped by
+    some more petroglyphs, but these ones were only around 1000 years old and done
+    by the Fremont peoples.</li>
 </ul>
 
-# More Pictures From the Extravaganza Loop
+## More Pictures From the Extravaganza Loop
 
 Another view of Spring Canyon on our first day of the trip.
 
-IMAGE|spring_canyon_02.webp|Spring Canyon
+![Spring Canyon](spring_canyon_02.webp)
 
 A view above our campsite in Spring Canyon
 
-IMAGE|spring_canyon_camp.webp|Where we camped in spring canyon
+![Where we camped in spring canyon](spring_canyon_camp.webp)

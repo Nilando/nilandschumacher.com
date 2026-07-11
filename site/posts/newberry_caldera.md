@@ -12,8 +12,7 @@ visiting Newberry and there still so much new stuff we got to see and still
 things that we didn't have time to get to. It's truly a park packed with awesome
 geological features to see.
 
-IMAGE|newberry_caldera_01.webp|Newberry Peak
-
+![Newberry Peak](newberry_caldera_01.webp)
 As volunteer park rangers, my Mom and Britt know alot about Newberry and 
 they both shared so much knowledge about the park with us. We got to go on a
 guided/interpretive hike with Britt who gave a great overview of the geological 
@@ -40,8 +39,7 @@ looking and walking slowly around the BOF, but we couldn't find any. Margo saw a
 tree frog that was hiding in the BOF, but by the time I turned to look at it it
 had jumped away into the pile of obsidian rocks.
 
-IMAGE|newberry_caldera_02.webp|The BOF
-
+![The BOF](newberry_caldera_02.webp)
 One fun memory I'd like to share was when we hiked out to a beach on East Lake. 
 We stopped at the beach for lunch and a swim after crossing a thin isthmus on a 
 "secret menu" trail midway on a ten mile hike around Paulina. The beach was 
@@ -58,8 +56,7 @@ rushed out of the ground with a strong sulfur smell. After that I thought I
 would enjoy the lake by just swimming and avoid stirring up any more sulfur, but 
 it was definitely a surprising experience!
 
-IMAGE|newberry_caldera_03.webp|Swimming in East Lake
-
+![Swimming in East Lake](newberry_caldera_03.webp)
 We also still didn't have time for a few cool things that we will have to come
 back for. There are several mile long lavatubes (pyroducts) that you
 can hike through as well as a hike to the top of a cinder cone thats covered in
@@ -85,4 +82,4 @@ hello to a park ranger, they just might share with you some epic volcano wisdom.
 
 Big BOF on three! 1, 2, 3! BOF!
 
-IMAGE|newberry_caldera_04.webp|Park Rangers in Action
+![Park Rangers in Action](newberry_caldera_04.webp)

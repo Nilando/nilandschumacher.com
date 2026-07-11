@@ -5,7 +5,7 @@ date:   2026-06-24
 categories: Travel Camping
 ---
 
-IMAGE|island_lake.webp|Island Lake
+![Island Lake](island_lake.webp)
 
 Last week I got to go camping at Carr Lake in the Tahoe National Forest with
 friends! We stayed for two nights at a very nice campsite right by the lake. 

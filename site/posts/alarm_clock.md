@@ -19,8 +19,7 @@ how to solder, I didn't know how to design a PCB, or even what exactly I wanted.
 However, I stupidly still felt confident on building an alarm clock and figured 
 I'd be able to deal with the questions & problems as they came.
 
-IMAGE|clock_sketch.webp|alarm clock
-
+![alarm clock](clock_sketch.webp)
 So one of the most important things an alarm clock needs to do is keep the
 time reasonably well. I had an Arduino and had completed a few basic projects 
 aimed at little kids. In one of the projects you build a little digital "hour glass". 
@@ -34,8 +33,7 @@ not lame). In the order was a DS3231 real time clock chip, a proto board, and a
 cheap soldering iron beginner kit. With all this, it would be possible to stick 
 the chip into a breadboard and begin building out some prototypes.
 
-IMAGE|clock_ds3231.webp|alarm clock
-
+![alarm clock](clock_ds3231.webp)
 My very first attempt at soldering the DS3231 into the proto board went
 alright. It took some messing around with trying different iron tips and moving the
 temperature dial on the iron around, but eventually the solder started to stick. 
@@ -46,8 +44,7 @@ I could begin interfacing with the chip to accurately read and set the time in s
 Soldering in the chip was the hardest part of the prototype, the rest of
 prototype just involved hand wiring in buttons, a buzzer, and a little LCD display.
 
-IMAGE|clock_prototype_1.webp|alarm clock
-
+![alarm clock](clock_prototype_1.webp)
 It immediately became obvious that the small LCD display was way too small. 
 The alarm clock was going to need a much bigger display to be easily readable,
 especially to be able to read the time from across the room. Nothing online was
@@ -72,8 +69,7 @@ program would loop through all four digits performing this process extremely
 fast, fast enough to make the display look to the human eye like all four digits 
 are on simultaneously.
 
-IMAGE|clock_prototype_2.webp|alarm clock
-
+![alarm clock](clock_prototype_2.webp)
 Once the circuitry was figured out, there was still the question of if
 the display would actually look any good. I had some transluscent polymer clay
 and thought it could be cool to embed the LEDS into the clay so that they could
@@ -113,8 +109,7 @@ confident that the design would get the job done. I pulled the trigger and order
 the final PCB, along with all the parts it would require. Again it took a couple 
 weeks before everything showed up.
 
-IMAGE|clock_pcb_design.webp|alarm clock
-
+![alarm clock](clock_pcb_design.webp)
 The final soldering session went a lot better than the first but it still wasn't
 the most enjoyable experience. The fan had been set up in a much better
 position, and the soldering was done much closer to the window. It seemed like 
@@ -126,8 +121,7 @@ plan coming further into place, but it becamse increasingly worrying that
 something could be wrong that would ruin the whole design. Only until everything
 was put together and turned on would it be clear if the clock was working.
 
-IMAGE|clock_pcb.webp|alarm clock
-
+![alarm clock](clock_pcb.webp)
 While prototyping with the arduino board, the process of loading
 programs onto the ATMEGA328PU chip was done somewhat automatically. The final 
 clock PCB design would require boot loading the alarm clock program on to 
@@ -154,8 +148,7 @@ could safely keep it one my nightstand. This last part of creating the case was
 tedious, but essentially I just wrapped up the PCB in wooden skewers covered in 
 clay and the case was done.
 
-IMAGE|clock_soldered_pcb.webp|alarm clock
-
+![alarm clock](clock_soldered_pcb.webp)
 All in all the alarm clock works pretty great. Its small, keeps the time well,
 is loud enough to wake me up on time, and looks pretty. 
 
@@ -166,4 +159,4 @@ on speaker would be pretty cool, but that would require quite a few more new par
 Overall though I'm happy with what I made, I had fun, and I learned alot. And 
 now I can wake up on time which is nice.
 
-IMAGE|clock_finished.webp|alarm clock
+![alarm clock](clock_finished.webp)
